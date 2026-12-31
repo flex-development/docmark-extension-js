@@ -1707,18 +1707,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@flex-development/docmark-extension-hashbang@npm:1.0.0-alpha.10":
-  version: 1.0.0-alpha.10
-  resolution: "@flex-development/docmark-extension-hashbang@npm:1.0.0-alpha.10"
+"@flex-development/docmark-extension-hashbang@npm:1.0.0-alpha.11":
+  version: 1.0.0-alpha.11
+  resolution: "@flex-development/docmark-extension-hashbang@npm:1.0.0-alpha.11"
   dependencies:
-    "@flex-development/docmark-factory-markers": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-factory-space": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-grammar": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.9"
-    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.15"
+    "@flex-development/docmark-factory-markers": "npm:1.0.0-alpha.21"
+    "@flex-development/docmark-factory-space": "npm:1.0.0-alpha.21"
+    "@flex-development/docmark-grammar": "npm:1.0.0-alpha.21"
+    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.13"
+    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.21"
     "@flex-development/mark-util-character": "npm:1.1.0"
     devlop: "npm:1.1.0"
-  checksum: 10/a8f9043ba7f3b9a2ec2082230162a258eff6bdb9e2f074fda295e30712c8cff1aae4ddebe4ebb565f5d8b723935b3f9011e7342de5cd0ae81c31131bd615e3ae
+  checksum: 10/042caf7bc204f20c62aa891cf2d65bb75b91987c6ec1b6d0156de414ed3364253b918c30f93e0be519ed390067f9010866b7aba2c8cf4e1528d1d03c4c218d5b
   languageName: node
   linkType: hard
 
@@ -1732,12 +1732,12 @@ __metadata:
     "@commitlint/types": "npm:21.2.3"
     "@edge-runtime/vm": "npm:5.0.0"
     "@flex-development/commitlint-config": "npm:1.0.1"
-    "@flex-development/docmark": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-extension-hashbang": "npm:1.0.0-alpha.10"
-    "@flex-development/docmark-factory-block": "npm:1.0.0-alpha.8"
-    "@flex-development/docmark-factory-line": "npm:1.0.0-alpha.11"
-    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.9"
-    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.15"
+    "@flex-development/docmark": "npm:1.0.0-alpha.25"
+    "@flex-development/docmark-extension-hashbang": "npm:1.0.0-alpha.11"
+    "@flex-development/docmark-factory-block": "npm:1.0.0-alpha.16"
+    "@flex-development/docmark-factory-line": "npm:1.0.0-alpha.19"
+    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.14"
+    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.23"
     "@flex-development/eslint-config": "npm:1.1.1"
     "@flex-development/export-regex": "npm:2.0.0"
     "@flex-development/grease": "npm:3.0.0-alpha.9"
@@ -1787,131 +1787,181 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@flex-development/docmark-factory-block@npm:1.0.0-alpha.8":
-  version: 1.0.0-alpha.8
-  resolution: "@flex-development/docmark-factory-block@npm:1.0.0-alpha.8"
+"@flex-development/docmark-factory-block@npm:1.0.0-alpha.16":
+  version: 1.0.0-alpha.16
+  resolution: "@flex-development/docmark-factory-block@npm:1.0.0-alpha.16"
   dependencies:
-    "@flex-development/docmark-factory-markers": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-factory-space": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-grammar": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.9"
-    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.15"
+    "@flex-development/docmark-factory-markers": "npm:1.0.0-alpha.23"
+    "@flex-development/docmark-factory-space": "npm:1.0.0-alpha.23"
+    "@flex-development/docmark-grammar": "npm:1.0.0-alpha.23"
+    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.14"
+    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.23"
+    "@flex-development/mark-util-character": "npm:2.0.0-alpha.6"
+    devlop: "npm:1.1.0"
+  checksum: 10/f6da30364fa395a3cd24923d68c6307650a87c44eaeef4a16feb6320bca71822e33adf043bb4197748ce2adfc86ba594da18fd8b6abafdb4cad7ab5af57aeab8
+  languageName: node
+  linkType: hard
+
+"@flex-development/docmark-factory-line@npm:1.0.0-alpha.19":
+  version: 1.0.0-alpha.19
+  resolution: "@flex-development/docmark-factory-line@npm:1.0.0-alpha.19"
+  dependencies:
+    "@flex-development/docmark-factory-markers": "npm:1.0.0-alpha.23"
+    "@flex-development/docmark-factory-space": "npm:1.0.0-alpha.23"
+    "@flex-development/docmark-grammar": "npm:1.0.0-alpha.23"
+    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.14"
+    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.23"
+    "@flex-development/mark-util-character": "npm:2.0.0-alpha.6"
+    devlop: "npm:1.1.0"
+  checksum: 10/8a607d5c458d93aac1bc325c7f7a81e3a163f87ff6c564e996095a4cf14babb7ffa036bae2980465f7b62856afcf0762e74aca25593da38e138b9db1d47125aa
+  languageName: node
+  linkType: hard
+
+"@flex-development/docmark-factory-markers@npm:1.0.0-alpha.21":
+  version: 1.0.0-alpha.21
+  resolution: "@flex-development/docmark-factory-markers@npm:1.0.0-alpha.21"
+  dependencies:
+    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.13"
+    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.21"
+    "@flex-development/mark": "npm:1.0.0-alpha.12"
+    devlop: "npm:1.1.0"
+  checksum: 10/4f1a5cd5bbd7145fc6d80be691b98d95dda2ab9b3b7e75bb02e4335071eda47112ef91b99b4741f380edda2e011edefe97c660bdc1dc859ee4cecf2198293337
+  languageName: node
+  linkType: hard
+
+"@flex-development/docmark-factory-markers@npm:1.0.0-alpha.23":
+  version: 1.0.0-alpha.23
+  resolution: "@flex-development/docmark-factory-markers@npm:1.0.0-alpha.23"
+  dependencies:
+    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.14"
+    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.23"
+    "@flex-development/mark-factory-markers": "npm:1.0.0-alpha.6"
+  checksum: 10/a7ef1bee6a1c5d79054c5f120653752bfaf5b0d58ea0d76da6963ef29d14a7e14592f8580406a2301b9d9377c54550121660ee31a6a0ac07cdd66b723f932da4
+  languageName: node
+  linkType: hard
+
+"@flex-development/docmark-factory-space@npm:1.0.0-alpha.21":
+  version: 1.0.0-alpha.21
+  resolution: "@flex-development/docmark-factory-space@npm:1.0.0-alpha.21"
+  dependencies:
+    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.21"
+    "@flex-development/mark-util-character": "npm:1.1.0"
+  checksum: 10/04b2843eff58776014788430ec1401da2cc2230729e542046e52b5b2247cbded81664d1a8b868798a0b5fc873f61d0d694b2a38feab1f8844467a044c9e00d58
+  languageName: node
+  linkType: hard
+
+"@flex-development/docmark-factory-space@npm:1.0.0-alpha.23":
+  version: 1.0.0-alpha.23
+  resolution: "@flex-development/docmark-factory-space@npm:1.0.0-alpha.23"
+  dependencies:
+    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.23"
+    "@flex-development/mark-factory-space": "npm:1.0.0-alpha.6"
+  checksum: 10/fa0c63a20d8417e4ba9c0e0d64f93e8bcd72c86792ef543c706dbca5d0805dececf57bfc0a3f2243d288d148955c1902a90aa72d21505d46d93c7d2a78ee3a90
+  languageName: node
+  linkType: hard
+
+"@flex-development/docmark-grammar@npm:1.0.0-alpha.21":
+  version: 1.0.0-alpha.21
+  resolution: "@flex-development/docmark-grammar@npm:1.0.0-alpha.21"
+  dependencies:
+    "@flex-development/docmark-factory-space": "npm:1.0.0-alpha.21"
+    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.13"
+    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.21"
     "@flex-development/mark-util-character": "npm:1.1.0"
     devlop: "npm:1.1.0"
-  checksum: 10/856bbc390399f4c9b2487c2aafdf1848fe468776915a224c666c47ac3b9bf3635a15a9bf02eee21ee2da540fc260a252903ebc2f8b4b19e6776cbc9be2004ea8
+  checksum: 10/9853a4b63fb1db1bf16c5cd86e48cff698367c0be7a2946a1c484852a3d147404ae1bbafc333be0dd71c818dfc80662e1e7a06d745071608e2e60bb864ee7fcd
   languageName: node
   linkType: hard
 
-"@flex-development/docmark-factory-line@npm:1.0.0-alpha.11":
-  version: 1.0.0-alpha.11
-  resolution: "@flex-development/docmark-factory-line@npm:1.0.0-alpha.11"
+"@flex-development/docmark-grammar@npm:1.0.0-alpha.23":
+  version: 1.0.0-alpha.23
+  resolution: "@flex-development/docmark-grammar@npm:1.0.0-alpha.23"
   dependencies:
-    "@flex-development/docmark-factory-markers": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-factory-space": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-grammar": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.9"
-    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.15"
-    "@flex-development/mark-util-character": "npm:1.1.0"
+    "@flex-development/docmark-factory-space": "npm:1.0.0-alpha.23"
+    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.14"
+    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.23"
+    "@flex-development/mark-util-character": "npm:2.0.0-alpha.6"
     devlop: "npm:1.1.0"
-  checksum: 10/f41bdc6add9166d8a56647f50dcf85757ed72fba71ed006b5de1cabc16c7a8cb7ae2fd82ce5b170795d77a59203fb5328c642c09e587be9d29f1de11d2b47615
+  checksum: 10/b3ef3f33cd9042ef136719367bf13d307d57142d258cba9c5f04faf90b7b6bc3639402f2f14a6aaaa93a79a3e7b15c73748f99248296d64e5e80004f3e820219
   languageName: node
   linkType: hard
 
-"@flex-development/docmark-factory-markers@npm:1.0.0-alpha.15":
-  version: 1.0.0-alpha.15
-  resolution: "@flex-development/docmark-factory-markers@npm:1.0.0-alpha.15"
+"@flex-development/docmark-util-combine-extensions@npm:1.0.0-alpha.23":
+  version: 1.0.0-alpha.23
+  resolution: "@flex-development/docmark-util-combine-extensions@npm:1.0.0-alpha.23"
   dependencies:
-    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.9"
-    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.15"
-    devlop: "npm:1.1.0"
-  checksum: 10/c1f6919133a061cf778b4d1e3901fc3e90a9c9a4352f974e4c9e53fdeb145643cca13cd163b69bb230daebbe0f263b620437ec1f52c55881208b5a4de02d7638
+    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.23"
+    "@flex-development/mark-util-combine-extensions": "npm:1.0.0-alpha.7"
+  checksum: 10/68b911bb8810b0f62e293715952a621eaba2ce1f7c21f0df00ebabe6594c6c498ad1d9878f4e0b34c31ea7dda1a8cd0211f09dbeb17d189b77aadc507ecfdd7f
   languageName: node
   linkType: hard
 
-"@flex-development/docmark-factory-space@npm:1.0.0-alpha.15":
-  version: 1.0.0-alpha.15
-  resolution: "@flex-development/docmark-factory-space@npm:1.0.0-alpha.15"
+"@flex-development/docmark-util-subtokenize@npm:1.0.0-alpha.23":
+  version: 1.0.0-alpha.23
+  resolution: "@flex-development/docmark-util-subtokenize@npm:1.0.0-alpha.23"
   dependencies:
-    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.15"
-    "@flex-development/mark-util-character": "npm:1.1.0"
-    micromark-util-types: "npm:2.0.2"
-  checksum: 10/ca4ea1b256c935d35d6c8678ffa6c2d0b22348fa78db25c9d0df5378efedaf6e8f9213f05159149f369f83402add037956b1e4c23e06af4b3d287e6344c69031
+    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.23"
+    "@flex-development/mark-util-subtokenize": "npm:1.0.0-alpha.6"
+  checksum: 10/34217e4f90d994421c050fd8e06893c7d1c6424f84df1af5fd5bbc790f565c603f8ddc5dff71e4b3da5cbb725033c5753763ea4f86c744297ca11ea6949cb0ba
   languageName: node
   linkType: hard
 
-"@flex-development/docmark-grammar@npm:1.0.0-alpha.15":
-  version: 1.0.0-alpha.15
-  resolution: "@flex-development/docmark-grammar@npm:1.0.0-alpha.15"
+"@flex-development/docmark-util-symbol@npm:1.0.0-alpha.13":
+  version: 1.0.0-alpha.13
+  resolution: "@flex-development/docmark-util-symbol@npm:1.0.0-alpha.13"
+  checksum: 10/19817d457faf8066e49246b5221c123b8878833e47735a1714ab3d5ba6af78b46a02b92462effa42ffbae65de7b96b63871cbfd8fea14109f4eaaa350223477d
+  languageName: node
+  linkType: hard
+
+"@flex-development/docmark-util-symbol@npm:1.0.0-alpha.14":
+  version: 1.0.0-alpha.14
+  resolution: "@flex-development/docmark-util-symbol@npm:1.0.0-alpha.14"
+  checksum: 10/c622ea76f74f1719e2de99d181125699d6e8e5c4b99494a8aafc410214523b9e9a79c51c77ebdaf99d25b2e51c9bdd5aba62935ae29c1c2d15bea0eb1568acdb
+  languageName: node
+  linkType: hard
+
+"@flex-development/docmark-util-types@npm:1.0.0-alpha.21":
+  version: 1.0.0-alpha.21
+  resolution: "@flex-development/docmark-util-types@npm:1.0.0-alpha.21"
   dependencies:
-    "@flex-development/docmark-factory-space": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.9"
-    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.15"
-    "@flex-development/mark-util-character": "npm:1.1.0"
-    devlop: "npm:1.1.0"
-  checksum: 10/8c0ba6a91052570d0da800602a096ae7cfdc7d5af55c5ceff73b8209b26261e807dc66313994ca60c3cb0cdb9887d037553ba02fe1fac9c892c9f28a2df68dce
-  languageName: node
-  linkType: hard
-
-"@flex-development/docmark-util-combine-extensions@npm:1.0.0-alpha.15":
-  version: 1.0.0-alpha.15
-  resolution: "@flex-development/docmark-util-combine-extensions@npm:1.0.0-alpha.15"
-  dependencies:
-    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.15"
-    "@flex-development/mark-util-chunked": "npm:1.0.0"
-    devlop: "npm:1.1.0"
-  checksum: 10/7e75fa93a6abe4bab9eee9a54c8eb831fb609734fadacccb9e00392d7ca29586923d4ad772de0e60db195a9c1f104c88b08fdde127ca5e29111873f264bedd6b
-  languageName: node
-  linkType: hard
-
-"@flex-development/docmark-util-subtokenize@npm:1.0.0-alpha.15":
-  version: 1.0.0-alpha.15
-  resolution: "@flex-development/docmark-util-subtokenize@npm:1.0.0-alpha.15"
-  dependencies:
-    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.9"
-    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.15"
-    "@flex-development/mark-util-chunked": "npm:1.0.0"
-    devlop: "npm:1.1.0"
-  checksum: 10/56798cb0667e4fe47b306a46371a4d47e07f893bfa66a51e82ef61fd58291bb5493f2d0f3738577d919ea9bf0286957d856ef3faca0a6b4f3987d3a5508988cd
-  languageName: node
-  linkType: hard
-
-"@flex-development/docmark-util-symbol@npm:1.0.0-alpha.9":
-  version: 1.0.0-alpha.9
-  resolution: "@flex-development/docmark-util-symbol@npm:1.0.0-alpha.9"
-  checksum: 10/2b0d5bab49f6caa0a7783d6cb4f917e7d5feb3999997da074545bfb54ea35d5051ab0a575145d11013f894e5036c602604d03ad5ebaaf4e8b237509fdabebf88
-  languageName: node
-  linkType: hard
-
-"@flex-development/docmark-util-types@npm:1.0.0-alpha.15":
-  version: 1.0.0-alpha.15
-  resolution: "@flex-development/docmark-util-types@npm:1.0.0-alpha.15"
-  dependencies:
-    "@flex-development/mark": "npm:1.0.0-alpha.4"
+    "@flex-development/mark": "npm:1.0.0-alpha.12"
     "@types/debug": "npm:4.1.13"
-    micromark-util-types: "npm:2.0.2"
-  checksum: 10/33b067f5237a1e10c8a6d2d94196b2a0a64806a22a5d451949db2aac2090e33c3639d965a61b2c7aeb59d0b282aa08f201e16aab1e1d0f37b908ab1dfb1b8f7a
+    micromark-util-types: "npm:2.0.3"
+  checksum: 10/f5d087cbad647e1b5b80a55f475896b28190570bde00db8fc1566dd70118935d4fba3137a5651a21de54def685aa1a91a91bb5d7e1b59d2f2b8562d48375e155
   languageName: node
   linkType: hard
 
-"@flex-development/docmark@npm:1.0.0-alpha.15":
-  version: 1.0.0-alpha.15
-  resolution: "@flex-development/docmark@npm:1.0.0-alpha.15"
+"@flex-development/docmark-util-types@npm:1.0.0-alpha.23":
+  version: 1.0.0-alpha.23
+  resolution: "@flex-development/docmark-util-types@npm:1.0.0-alpha.23"
   dependencies:
-    "@flex-development/docmark-factory-space": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-grammar": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-util-combine-extensions": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-util-subtokenize": "npm:1.0.0-alpha.15"
-    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.9"
-    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.15"
-    "@flex-development/mark": "npm:1.0.0-alpha.4"
-    "@flex-development/mark-parser": "npm:1.0.0-alpha.19"
-    "@flex-development/mark-util-character": "npm:1.1.0"
-    "@flex-development/mark-util-chunked": "npm:1.0.0"
+    "@flex-development/mark": "npm:1.0.0-alpha.19"
+    "@types/debug": "npm:4.1.13"
+    micromark-util-types: "npm:2.0.3"
+  checksum: 10/28c650b219cbcf546e5ae9b7765ac57756362b44305adbef0864c0531550d22b041e316e60a1f0902c4648c60f644ff57fab19579d3c1f2173d9de8f0a2fd7a0
+  languageName: node
+  linkType: hard
+
+"@flex-development/docmark@npm:1.0.0-alpha.25":
+  version: 1.0.0-alpha.25
+  resolution: "@flex-development/docmark@npm:1.0.0-alpha.25"
+  dependencies:
+    "@flex-development/docmark-factory-space": "npm:1.0.0-alpha.23"
+    "@flex-development/docmark-grammar": "npm:1.0.0-alpha.23"
+    "@flex-development/docmark-util-combine-extensions": "npm:1.0.0-alpha.23"
+    "@flex-development/docmark-util-subtokenize": "npm:1.0.0-alpha.23"
+    "@flex-development/docmark-util-symbol": "npm:1.0.0-alpha.14"
+    "@flex-development/docmark-util-types": "npm:1.0.0-alpha.23"
+    "@flex-development/mark": "npm:1.0.0-alpha.19"
+    "@flex-development/mark-parser": "npm:1.0.0-alpha.27"
+    "@flex-development/mark-util-character": "npm:2.0.0-alpha.6"
+    "@flex-development/mark-util-chunked": "npm:2.0.0-alpha.6"
     devlop: "npm:1.1.0"
-    micromark-core-commonmark: "npm:2.0.3"
+    micromark: "npm:4.0.3"
+    micromark-core-commonmark: "npm:2.0.4"
     micromark-util-subtokenize: "npm:2.1.0"
-    micromark-util-types: "npm:2.0.2"
-  checksum: 10/08fdba0523ee5eca2f3dd0d4d20f7d7ffe470bef61b44f2dca5a2af0aa7b6424b3a30cfbc0c9369c914ae10bb9fac41b8fc1076fd90a9a1fd815036d9c90cec1
+    micromark-util-types: "npm:2.0.3"
+  checksum: 10/6248caadb95c83f94601db9d9c7ba632bee38a86d5a5be01647c27a494d8d573dbfcaadc6a4db1da75f2cb771270bd0d9ded3d6a9ecedfc9aeae43b9182aa69b
   languageName: node
   linkType: hard
 
@@ -2103,18 +2153,43 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@flex-development/mark-parser@npm:1.0.0-alpha.19":
-  version: 1.0.0-alpha.19
-  resolution: "@flex-development/mark-parser@npm:1.0.0-alpha.19"
+"@flex-development/mark-factory-markers@npm:1.0.0-alpha.6":
+  version: 1.0.0-alpha.6
+  resolution: "@flex-development/mark-factory-markers@npm:1.0.0-alpha.6"
   dependencies:
-    "@flex-development/mark": "npm:1.0.0-alpha.4"
-    "@flex-development/mark-util-character": "npm:1.1.0"
-    "@flex-development/mark-util-chunked": "npm:1.0.0"
-    "@flex-development/mark-util-symbol": "npm:3.1.0"
+    "@flex-development/mark": "npm:1.0.0-alpha.19"
+    "@flex-development/mark-util-character": "npm:2.0.0-alpha.6"
+    devlop: "npm:1.1.0"
+  checksum: 10/7ef164fab3d5ae6f38e346a0e76bee0744f92b798002eb75b93bfad55c76f8bbd017d9837c3da73428135ebf02570b3195ec416b5bac9be4203c539b4cc3f6d3
+  languageName: node
+  linkType: hard
+
+"@flex-development/mark-factory-space@npm:1.0.0-alpha.6":
+  version: 1.0.0-alpha.6
+  resolution: "@flex-development/mark-factory-space@npm:1.0.0-alpha.6"
+  dependencies:
+    "@flex-development/mark": "npm:1.0.0-alpha.19"
+    "@flex-development/mark-util-character": "npm:2.0.0-alpha.6"
+  checksum: 10/c2caf5c610cd2c34faa65681cb85814c4037b336bd3e14123291e8101b6a57ad7fdee4fcc385ca3eca6bf06b0bb4284efdab87e7d542887841bb77d1a23788f8
+  languageName: node
+  linkType: hard
+
+"@flex-development/mark-parser@npm:1.0.0-alpha.27":
+  version: 1.0.0-alpha.27
+  resolution: "@flex-development/mark-parser@npm:1.0.0-alpha.27"
+  dependencies:
+    "@flex-development/mark": "npm:1.0.0-alpha.19"
+    "@flex-development/mark-util-character": "npm:2.0.0-alpha.6"
+    "@flex-development/mark-util-chunked": "npm:2.0.0-alpha.6"
+    "@flex-development/mark-util-combine-extensions": "npm:1.0.0-alpha.7"
+    "@flex-development/mark-util-decode": "npm:1.0.0-alpha.7"
+    "@flex-development/mark-util-resolve-all": "npm:1.0.0-alpha.7"
+    "@flex-development/mark-util-serialize": "npm:1.0.0-alpha.7"
+    "@flex-development/mark-util-symbol": "npm:1.0.0-alpha.17"
     "@flex-development/unist-util-builder": "npm:2.0.0"
     debug: "npm:4.4.3"
     devlop: "npm:1.1.0"
-  checksum: 10/6d0cedf7406d5c92ad67f085cd5d20dc29d03edd3df8396df7a20a467a6662ca7f183f4adb301a65cb612c3a8bc96f2890dbc2ee3d34ea7ca68535ef9fdac70b
+  checksum: 10/09db161e50d0652b9240f047ef36d92361d49f35524cd738fb457c826310c4a6e3e74a883ecdad08f2124bac1582fdc21128d57b43ca32abae69e1dc01a025fd
   languageName: node
   linkType: hard
 
@@ -2128,20 +2203,86 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@flex-development/mark-util-chunked@npm:1.0.0":
-  version: 1.0.0
-  resolution: "@flex-development/mark-util-chunked@npm:1.0.0"
+"@flex-development/mark-util-character@npm:2.0.0-alpha.6":
+  version: 2.0.0-alpha.6
+  resolution: "@flex-development/mark-util-character@npm:2.0.0-alpha.6"
   dependencies:
-    "@flex-development/mark": "npm:1.0.0-alpha.1"
-    "@flex-development/mark-util-symbol": "npm:3.0.0"
-  checksum: 10/5ca1986ab3ab3664c9a910ddd3161eb0599c9d1a1431c86980a29448a670e0bbcf7ef7d689c38b29f8915a8991cb7d19cf3b99cec45c885776c4985d0afd4bbd
+    "@flex-development/mark": "npm:1.0.0-alpha.19"
+    "@flex-development/mark-util-symbol": "npm:1.0.0-alpha.17"
+  checksum: 10/fd5b48b0b5fe700e8dea374ea650a7e5322d23a9494393be795db93c45d1ffa9bb38f2c22e703ea47305c9ffabc96e24926684968f72fe4a822acb77adbe5882
   languageName: node
   linkType: hard
 
-"@flex-development/mark-util-symbol@npm:3.0.0":
-  version: 3.0.0
-  resolution: "@flex-development/mark-util-symbol@npm:3.0.0"
-  checksum: 10/45ec31061e04a0366016d66f9c445caced13cf9b61eb6e09a1e1bb1f6b2353ed8fc4f70aebd3010d70eb83d1a9d197a202cbd131952ff377c2f5383c2c7656e7
+"@flex-development/mark-util-chunked@npm:2.0.0-alpha.6":
+  version: 2.0.0-alpha.6
+  resolution: "@flex-development/mark-util-chunked@npm:2.0.0-alpha.6"
+  dependencies:
+    "@flex-development/mark": "npm:1.0.0-alpha.19"
+    "@flex-development/mark-util-symbol": "npm:1.0.0-alpha.17"
+  checksum: 10/0e1add4dc3ecab93e4f1492179fb6c702c4b1873e740fb36d89ec5558b65342f316f5a9276cd4bcc36dd435febfb0b2511a3190e752456ad49ab55ea4bd7fd35
+  languageName: node
+  linkType: hard
+
+"@flex-development/mark-util-combine-extensions@npm:1.0.0-alpha.7":
+  version: 1.0.0-alpha.7
+  resolution: "@flex-development/mark-util-combine-extensions@npm:1.0.0-alpha.7"
+  dependencies:
+    "@flex-development/mark": "npm:1.0.0-alpha.19"
+    "@flex-development/mark-util-chunked": "npm:2.0.0-alpha.6"
+    "@flex-development/mark-util-symbol": "npm:1.0.0-alpha.17"
+    devlop: "npm:1.1.0"
+  checksum: 10/451558b67bb7e811fc419a59778545d38b9316d5a7d5b53f218d7f9595757cf31a653a62be03459fe44ee9be2aa42e281c1eb2efbff0a7c709b3464c17a3b715
+  languageName: node
+  linkType: hard
+
+"@flex-development/mark-util-decode@npm:1.0.0-alpha.7":
+  version: 1.0.0-alpha.7
+  resolution: "@flex-development/mark-util-decode@npm:1.0.0-alpha.7"
+  dependencies:
+    "@flex-development/mark": "npm:1.0.0-alpha.19"
+    "@flex-development/mark-util-character": "npm:2.0.0-alpha.6"
+    "@flex-development/mark-util-symbol": "npm:1.0.0-alpha.17"
+  checksum: 10/a977fc5acb730720946dfe09a9c8485e61ab796f04d9bab41ffdce06f8985268cf325d917e483afab520f3461215e5237f8af96b2a370fe3e39d296cdc40d08e
+  languageName: node
+  linkType: hard
+
+"@flex-development/mark-util-resolve-all@npm:1.0.0-alpha.7":
+  version: 1.0.0-alpha.7
+  resolution: "@flex-development/mark-util-resolve-all@npm:1.0.0-alpha.7"
+  dependencies:
+    "@flex-development/mark": "npm:1.0.0-alpha.19"
+  checksum: 10/f5b8d140d94e7a1db3efed3718fe1e775678687e84560ad24d1d60f40c18a9d9d76fef052f12f506191cd1e54c34a107344a2c2cc70ba0913d6499594cd149de
+  languageName: node
+  linkType: hard
+
+"@flex-development/mark-util-serialize@npm:1.0.0-alpha.7":
+  version: 1.0.0-alpha.7
+  resolution: "@flex-development/mark-util-serialize@npm:1.0.0-alpha.7"
+  dependencies:
+    "@flex-development/mark": "npm:1.0.0-alpha.19"
+    "@flex-development/mark-util-character": "npm:2.0.0-alpha.6"
+    "@flex-development/mark-util-symbol": "npm:1.0.0-alpha.17"
+    devlop: "npm:1.1.0"
+  checksum: 10/664f98dbbf34c4a4b5d90e00774d7a0c56f2bb1dcf31aeabac97cf5ba8b1e03ea1f983f1fbad973ccce74f182885c7a0710d65a23dd24d93f4276043af21a715
+  languageName: node
+  linkType: hard
+
+"@flex-development/mark-util-subtokenize@npm:1.0.0-alpha.6":
+  version: 1.0.0-alpha.6
+  resolution: "@flex-development/mark-util-subtokenize@npm:1.0.0-alpha.6"
+  dependencies:
+    "@flex-development/mark": "npm:1.0.0-alpha.19"
+    "@flex-development/mark-util-chunked": "npm:2.0.0-alpha.6"
+    "@flex-development/mark-util-symbol": "npm:1.0.0-alpha.17"
+    devlop: "npm:1.1.0"
+  checksum: 10/dbdc415f42844b0965303b3200953c4cb79771e13a9d7af17235767f5b86ff1023922414a08e4bb4a7f5a063ce3b28f2a56fcf2c723f6fd3a9e81f65bbd093ab
+  languageName: node
+  linkType: hard
+
+"@flex-development/mark-util-symbol@npm:1.0.0-alpha.17":
+  version: 1.0.0-alpha.17
+  resolution: "@flex-development/mark-util-symbol@npm:1.0.0-alpha.17"
+  checksum: 10/03ff95e2fc745f3d53bb2daa4091d21938e4320cb7a1cd89c7a20e9e26d2144af512718b79b42b68a08c28374ae1b849ef8c463e316536d5bc3befeb4179719b
   languageName: node
   linkType: hard
 
@@ -2152,13 +2293,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@flex-development/mark@npm:1.0.0-alpha.1":
-  version: 1.0.0-alpha.1
-  resolution: "@flex-development/mark@npm:1.0.0-alpha.1"
+"@flex-development/mark@npm:1.0.0-alpha.12":
+  version: 1.0.0-alpha.12
+  resolution: "@flex-development/mark@npm:1.0.0-alpha.12"
   dependencies:
     "@flex-development/unist-util-types": "npm:1.6.1"
     "@types/unist": "npm:3.0.3"
-  checksum: 10/7329561e42c49429de401b368fdaec235b60d12e85b503ffb6c5facf9cff19201801515ecc470c89fd1b60dc280b4bf5e6c53285dbf92d674bd0d36a53ef1122
+  checksum: 10/c96a84760f6171e29660485b4f719f85add4918c565538c9fc6fe175876469169ebab349f4f7f0dd03649facdb42287c66b8585c0c74fdf53d505688da10402f
+  languageName: node
+  linkType: hard
+
+"@flex-development/mark@npm:1.0.0-alpha.19":
+  version: 1.0.0-alpha.19
+  resolution: "@flex-development/mark@npm:1.0.0-alpha.19"
+  dependencies:
+    "@flex-development/unist-util-types": "npm:1.6.1"
+    "@types/debug": "npm:4.1.13"
+    "@types/unist": "npm:3.0.3"
+  checksum: 10/bfd2f10fee27146dd46a34a2e7976ed4539cc808755df1f32d14996db82f297ed4a92d6521c1802eda69ce49d9d5e21d361e97b8b5b948539c3e7a48c260dfe3
   languageName: node
   linkType: hard
 
@@ -2169,16 +2321,6 @@ __metadata:
     "@flex-development/unist-util-types": "npm:1.6.1"
     "@types/unist": "npm:3.0.3"
   checksum: 10/9c6f77135b4c37e1f1699b093cb374410db93230c411893c9ad7fab48b0fe3554c1af05d9352296ee1fbeb8e8d97ee27b44a30e396aab46c4d30fe993052d72a
-  languageName: node
-  linkType: hard
-
-"@flex-development/mark@npm:1.0.0-alpha.4":
-  version: 1.0.0-alpha.4
-  resolution: "@flex-development/mark@npm:1.0.0-alpha.4"
-  dependencies:
-    "@flex-development/unist-util-types": "npm:1.6.1"
-    "@types/unist": "npm:3.0.3"
-  checksum: 10/f73ffabcebb3d31eb291dcdcdcefc375b703c74a60d0015cb5dc1b1e3b195417f6a6566db8b52512bc833229779162a1ae836f57d127639e35689c34bed24a30
   languageName: node
   linkType: hard
 
@@ -8420,27 +8562,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"micromark-core-commonmark@npm:2.0.3, micromark-core-commonmark@npm:^2.0.0":
-  version: 2.0.3
-  resolution: "micromark-core-commonmark@npm:2.0.3"
+"micromark-core-commonmark@npm:2.0.4, micromark-core-commonmark@npm:^2.0.0":
+  version: 2.0.4
+  resolution: "micromark-core-commonmark@npm:2.0.4"
   dependencies:
     decode-named-character-reference: "npm:^1.0.0"
     devlop: "npm:^1.0.0"
     micromark-factory-destination: "npm:^2.0.0"
     micromark-factory-label: "npm:^2.0.0"
-    micromark-factory-space: "npm:^2.0.0"
+    micromark-factory-space: "npm:^2.1.0"
     micromark-factory-title: "npm:^2.0.0"
     micromark-factory-whitespace: "npm:^2.0.0"
     micromark-util-character: "npm:^2.0.0"
     micromark-util-chunked: "npm:^2.0.0"
     micromark-util-classify-character: "npm:^2.0.0"
+    micromark-util-edit-map: "npm:^1.0.0"
     micromark-util-html-tag-name: "npm:^2.0.0"
     micromark-util-normalize-identifier: "npm:^2.0.0"
     micromark-util-resolve-all: "npm:^2.0.0"
     micromark-util-subtokenize: "npm:^2.0.0"
     micromark-util-symbol: "npm:^2.0.0"
-    micromark-util-types: "npm:^2.0.0"
-  checksum: 10/2b98b9eba1463850ebd8f338f966bd2113dafe764b490ebee3dccab3764d3c48b53fe67673297530e56bf54f58de27dfd1952ed79c5b4e32047cb7f29bd807f2
+    micromark-util-types: "npm:^2.0.3"
+  checksum: 10/722b9167df5c922af059b1836d4160b2bf7228933e42a7c5e08e78f3b4500985f0b2cc12c05b883c57ef94adbd2bd1cf3670b9ce5b1ff1dea5abe1ada51d5be2
   languageName: node
   linkType: hard
 
@@ -8680,13 +8823,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"micromark-factory-space@npm:^2.0.0":
-  version: 2.0.1
-  resolution: "micromark-factory-space@npm:2.0.1"
+"micromark-factory-space@npm:^2.0.0, micromark-factory-space@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "micromark-factory-space@npm:2.1.0"
   dependencies:
     micromark-util-character: "npm:^2.0.0"
     micromark-util-types: "npm:^2.0.0"
-  checksum: 10/1bd68a017c1a66f4787506660c1e1c5019169aac3b1cb075d49ac5e360e0b2065e984d4e1d6e9e52a9d44000f2fa1c98e66a743d7aae78b4b05616bf3242ed71
+  checksum: 10/55d9c3c14bb79d6d205a8c15078f77806419b534c96590ba9add3b7997248366a4d18212ea7e5dd6cd6782020b88bb9716c2b50144ec0e78912448cea4013843
   languageName: node
   linkType: hard
 
@@ -8775,6 +8918,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"micromark-util-edit-map@npm:^1.0.0":
+  version: 1.0.0
+  resolution: "micromark-util-edit-map@npm:1.0.0"
+  dependencies:
+    micromark-util-types: "npm:^2.0.0"
+  checksum: 10/aff3c196cb15f54e017a5b5924cd651d670a679f9c44fb6ab2b6bfc6ee7ea4fb03465674b4bfef41d601baee7d4d6605605135f61e5588f914005f70e711412f
+  languageName: node
+  linkType: hard
+
 "micromark-util-encode@npm:^2.0.0":
   version: 2.0.1
   resolution: "micromark-util-encode@npm:2.0.1"
@@ -8852,16 +9004,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"micromark-util-types@npm:2.0.2, micromark-util-types@npm:^2.0.0":
-  version: 2.0.2
-  resolution: "micromark-util-types@npm:2.0.2"
-  checksum: 10/a9eb067bd9384eab61942285d53738aa22f3fef4819eaf20249bec6ec13f1e4da2800230fd0ceb7e705108987aa9062fe3e9a8e5e48aa60180db80b9489dc3e2
+"micromark-util-types@npm:2.0.3, micromark-util-types@npm:^2.0.0, micromark-util-types@npm:^2.0.3":
+  version: 2.0.3
+  resolution: "micromark-util-types@npm:2.0.3"
+  checksum: 10/6e451c6d884669dba29395dbcd2c209801c5afa5b0e191d2a67846a4ed6e6efc9b775a92111056e5cfe98249cc49d7b82d71be9a10b5aee752902da1465d4841
   languageName: node
   linkType: hard
 
-"micromark@npm:^4.0.0":
-  version: 4.0.2
-  resolution: "micromark@npm:4.0.2"
+"micromark@npm:4.0.3, micromark@npm:^4.0.0":
+  version: 4.0.3
+  resolution: "micromark@npm:4.0.3"
   dependencies:
     "@types/debug": "npm:^4.0.0"
     debug: "npm:^4.0.0"
@@ -8873,6 +9025,7 @@ __metadata:
     micromark-util-chunked: "npm:^2.0.0"
     micromark-util-combine-extensions: "npm:^2.0.0"
     micromark-util-decode-numeric-character-reference: "npm:^2.0.0"
+    micromark-util-edit-map: "npm:^1.0.0"
     micromark-util-encode: "npm:^2.0.0"
     micromark-util-normalize-identifier: "npm:^2.0.0"
     micromark-util-resolve-all: "npm:^2.0.0"
@@ -8880,7 +9033,7 @@ __metadata:
     micromark-util-subtokenize: "npm:^2.0.0"
     micromark-util-symbol: "npm:^2.0.0"
     micromark-util-types: "npm:^2.0.0"
-  checksum: 10/1b85e49c8f71013df2d07a59e477deb72cd325d41cc15f35b2aa52b8b7a93fed45498ce3e18ed34464a9afa9ba8a9210b2509454b2a2d16ac06c7429f562bfac
+  checksum: 10/a6a309bc07fb63f974f8916e7723b1a3b810a8fd029a51ad8d364718151b9ad5124aebe768d4e37c5cf027ae9492a1de6df855021866e3cc40894d0d2d50070d
   languageName: node
   linkType: hard
 
